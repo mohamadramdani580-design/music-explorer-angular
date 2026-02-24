@@ -1,0 +1,26 @@
+@if (user) {
+
+  <h2>Welcome, {{ user.username }}!</h2>
+  <p><strong>Email:</strong> {{ user.email }}</p>
+
+  <h3>Your Favorites</h3>
+
+  @if (favorites.length > 0) {
+
+    @for (track of favorites; let i = $index; track track.trackId) {
+      <div class="track-card">
+        <img [src]="track.artworkUrl100" alt="cover" />
+        <h4>{{ track.trackName }}</h4>
+        <p>{{ track.artistName }}</p>
+      </div>
+    }
+
+  } @else {
+    <p>You have no favorites yet.</p>
+  }
+
+} @else {
+
+  <p>You are not logged in.</p>
+
+}

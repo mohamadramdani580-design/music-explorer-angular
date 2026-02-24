@@ -1,0 +1,25 @@
+@if (track) {
+  <div class="track-detail-container">
+    <h1>{{ track.trackName }}</h1>
+    <h3>{{ track.artistName }}</h3>
+    <p><strong>Album :</strong> {{ track.collectionName }}</p>
+
+    <img [src]="track.artworkUrl100" alt="{{ track.trackName }}" />
+
+    @if (track.previewUrl) {
+      <div>
+        <h4>Écouter un extrait :</h4>
+        <audio controls>
+          <source [src]="track.previewUrl" type="audio/mpeg" />
+          Votre navigateur ne supporte pas l'audio.
+        </audio>
+      </div>
+    }
+
+    <button (click)="addToFavorites(track)">Ajouter aux favoris</button>
+  </div>
+} @else {
+  <div>
+    <p>Aucun détail trouvé pour ce track.</p>
+  </div>
+}

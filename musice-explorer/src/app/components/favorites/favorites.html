@@ -1,0 +1,16 @@
+<h2>My Favorites</h2>
+
+@if (favorites.length > 0) {
+  @for (track of favorites; track track.trackId) {
+    <div class="track-card">
+      <img [src]="track.artworkUrl100" alt="cover">
+      <h3>{{ track.trackName }}</h3>
+      <p>{{ track.artistName }}</p>
+
+      <button (click)="viewDetails(track.trackId)">Voir détails</button>
+      <button (click)="removeFavorite(track.trackId)">Supprimer</button>
+    </div>
+  }
+} @else {
+  <p>You have no favorites yet.</p>
+}

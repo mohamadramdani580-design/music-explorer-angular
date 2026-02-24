@@ -1,0 +1,59 @@
+/* Background */
+.about-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1e1e2f, #2b2b45);
+  padding: 20px;
+}
+
+/* Card */
+.about-card {
+  background: #ffffff;
+  padding: 40px;
+  max-width: 800px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Title */
+.about-card h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #2b2b45;
+}
+
+/* Description */
+.description {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* Info Section */
+.info p {
+  font-size: 15px;
+  margin: 8px 0;
+  color: #333;
+}
+
+.info span {
+  font-weight: bold;
+  color: #1e1e2f;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

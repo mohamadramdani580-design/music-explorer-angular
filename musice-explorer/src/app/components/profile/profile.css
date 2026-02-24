@@ -1,0 +1,15 @@
+.track-card {
+  display: inline-block;
+  width: 180px;
+  margin: 10px;
+  padding: 10px;
+  background: #f4f4f4;
+  border-radius: 6px;
+  text-align: center;
+  box-shadow: 1px 1px 5px rgba(0,0,0,0.1);
+}
+
+.track-card img {
+  width: 100px;
+  border-radius: 4px;
+}

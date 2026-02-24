@@ -1,0 +1,11 @@
+<div class="music">
+<h1> Bienvenue sur MusicApp 🎵</h1>
+<input type="text" [formControl]="searchControl" placeholder="Recherche de musique..." />
+</div>
+<div *ngFor="let track of results" class="track-card">
+  <img [src]="track.artworkUrl100" alt="{{ track.trackName }}" />
+  <h3>{{ track.trackName }}</h3>
+  <p>{{ track.artistName }}</p>
+  <button (click)="addToFavorites(track)">Ajouter aux favoris</button>
+  <a [routerLink]="['/track', track.trackId]">Voir détails</a>
+</div>
